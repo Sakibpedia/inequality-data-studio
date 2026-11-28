@@ -96,8 +96,8 @@ def insight_econ_data_cleaner(result: dict[str, Any]) -> str:
             f"{len(result['outliers'])} outliers and {result['missing']} missing values found.")
 
 ENGINES: dict[str, dict[str, Any]] = {
-    "gini_inequality": {"title": 'Gini Inequality', "analyze": engine_gini_inequality, "insight": insight_gini_inequality, "sample": {'incomes': [10, 20, 30, 40, 50, 60, 200], 'poverty_line': 25}},
-    "poverty_profile": {"title": 'Poverty Profile', "analyze": engine_poverty_profile, "insight": insight_poverty_profile, "sample": {'incomes': [10, 20, 30, 40, 50], 'poverty_line': 25}},
-    "hdi_calculator": {"title": 'HDI Calculator', "analyze": engine_hdi_calculator, "insight": insight_hdi_calculator, "sample": {'life_expectancy': 72, 'education_years': 11, 'gnis': 18000}},
-    "econ_data_cleaner": {"title": 'Econ Data Cleaner', "analyze": engine_econ_data_cleaner, "insight": insight_econ_data_cleaner, "sample": {'records': [{'id': 'a', 'value': 10}, {'id': 'b', 'value': 11}, {'id': 'c', 'value': None}, {'id': 'd', 'value': 500}]}},
+    "gini_inequality": {"title": 'Gini Inequality', "desc": 'Gini coefficient, top income shares and poverty headcount.', "analyze": engine_gini_inequality, "insight": insight_gini_inequality, "sample": {'incomes': [10, 20, 30, 40, 50, 60, 200], 'poverty_line': 25}},
+    "poverty_profile": {"title": 'Poverty Profile', "desc": 'Headcount, poverty gap and squared gap from household incomes.', "analyze": engine_poverty_profile, "insight": insight_poverty_profile, "sample": {'incomes': [10, 20, 30, 40, 50], 'poverty_line': 25}},
+    "hdi_calculator": {"title": 'HDI Calculator', "desc": 'Human development index from life expectancy, education and income.', "analyze": engine_hdi_calculator, "insight": insight_hdi_calculator, "sample": {'life_expectancy': 72, 'education_years': 11, 'gnis': 18000}},
+    "econ_data_cleaner": {"title": 'Econ Data Cleaner', "desc": 'Detect missing values, outliers and implausible economic observations.', "analyze": engine_econ_data_cleaner, "insight": insight_econ_data_cleaner, "sample": {'records': [{'id': 'a', 'value': 10}, {'id': 'b', 'value': 11}, {'id': 'c', 'value': None}, {'id': 'd', 'value': 500}]}},
 }
