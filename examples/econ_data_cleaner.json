@@ -1,0 +1,20 @@
+{
+  "records": [
+    {
+      "id": "a",
+      "value": 10
+    },
+    {
+      "id": "b",
+      "value": 11
+    },
+    {
+      "id": "c",
+      "value": null
+    },
+    {
+      "id": "d",
+      "value": 500
+    }
+  ]
+}
